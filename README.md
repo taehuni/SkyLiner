@@ -1,48 +1,14 @@
-<div align="center">
-
 # SkyLiner
 
-**도쿄 지하철 노선도에서 역·시간표·주변 장소·날씨를 조회하는 웹 애플리케이션**
+**도쿄에서 다음 열차를 기다리는 동안, 이 역 주변에는 어디를 들를 수 있을까?**
 
-학교에서 처음 진행한 웹 팀 프로젝트의 구현 내용과 한계를 현재 시점에서 다시 정리한 저장소입니다.
+모바일 노선도에서 마루노우치선이나 히비야선의 역을 누르면 다음 열차 시간이 열립니다. 역 상세 화면에서는 날씨와 주변 장소를 보고, 장소별 평점·주소·영업시간을 확인할 수 있습니다.
 
-![Project Status](https://img.shields.io/badge/status-incomplete%20%2F%20archived-E67E22)
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=000)
-![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=fff)
-![MySQL](https://img.shields.io/badge/MySQL-database-4479A1?logo=mysql&logoColor=fff)
-![Team Project](https://img.shields.io/badge/type-school%20team%20project-6C63FF)
+React · Express · MySQL | 2025년 학교 팀 프로젝트 | 개발 종료
 
-</div>
-
-> **Project Status: Incomplete / Archived**
->
-> 학교에서 처음 진행한 웹 팀 프로젝트로, 일부 기능은 구현을 완료하지 못했습니다. 현재 기준에서는 코드 구조, 예외 처리, 테스트, 데스크톱 대응 등에 개선할 부분이 있습니다. 이 저장소는 완성된 서비스가 아니라 당시 실제로 구현한 범위와 개발 과정에서 얻은 경험을 기록하기 위해 정리했습니다.
-
-## Contents
-
-- [Overview](#overview)
-- [Feature Status](#feature-status)
-- [Main Flow](#main-flow)
-- [Architecture](#architecture)
-- [Tech Stack](#tech-stack)
-- [API Scope](#api-scope)
-- [Database](#database)
-- [Getting Started](#getting-started)
-- [Current Limitations](#current-limitations)
-- [Verification](#verification)
-- [Retrospective](#retrospective)
-- [Team & Contribution](#team--contribution)
-
-## Overview
-
-SkyLiner는 도쿄 지하철 이용자가 노선도에서 역을 선택해 다음 열차와 주변 관광 정보를 확인할 수 있도록 기획한 웹 애플리케이션입니다.
-
-React 화면과 Express API, MySQL 데이터베이스를 연결했으며, ODPT·Google Places·Open-Meteo 등의 외부 데이터를 수집하는 스크립트도 작성했습니다. 다만 사용자 화면에서 연결된 기능과 백엔드에만 구현된 기능이 섞여 있고, 검색·길찾기·관리자 기능 등은 완성되지 않았습니다.
-
-- 개발 기간: 2025.10 ~ 2025.12 (Git 기록 기준)
-- 형태: 학교 팀 프로젝트
-- 화면에 표현한 노선: 도쿄 메트로 마루노우치선·히비야선
-- 현재 운영 여부: 운영하지 않음
+| 모바일 화면에서 사용 가능 | 백엔드에 구현 | 미완성 |
+|---|---|---|
+| 역 선택, 다음 열차, 날씨, 주변 장소 | 최단 시간·최소 환승 경로 계산 | 길찾기 화면, 역 검색, 데스크톱 바텀시트 연결 |
 
 ## Feature Status
 
